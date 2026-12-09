@@ -5,11 +5,11 @@
 class Runpodctl < Formula
   desc "runpodctl is a CLI tool to manage your GPU pods on RunPod."
   homepage "https://github.com/runpod/runpodctl"
-  version "3.1.2"
+  version "3.1.3"
 
   on_macos do
-    url "https://github.com/runpod/runpodctl/releases/download/v3.1.2/runpodctl-darwin-all.tar.gz"
-    sha256 "a4d49624e87a7c4ba0d65614a76d9ce5779eb4c6ce4ed2cb48f921187c396cb5"
+    url "https://github.com/runpod/runpodctl/releases/download/v3.1.3/runpodctl-darwin-all.tar.gz"
+    sha256 "8a02ebd576ba80bf4eb6fdfc2229f3df5c836d221a86ef03afa192bd825509e0"
 
     define_method(:install) do
       bin.install "runpodctl"
@@ -18,15 +18,15 @@ class Runpodctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runpod/runpodctl/releases/download/v3.1.2/runpodctl-linux-amd64.tar.gz"
-      sha256 "a658104e837be01d389228290203b4d7900ca128edb8e0c426486f2647960aa2"
+      url "https://github.com/runpod/runpodctl/releases/download/v3.1.3/runpodctl-linux-amd64.tar.gz"
+      sha256 "84d5395e2e6acefb7d2d4bca47d24b9020783d9b562014c60119721e31b2a66d"
       define_method(:install) do
         bin.install "runpodctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runpod/runpodctl/releases/download/v3.1.2/runpodctl-linux-arm64.tar.gz"
-      sha256 "03d872adbbed9bad2c7a95985fb47a19e77866e2bf6583a77a8b75fc4328c876"
+      url "https://github.com/runpod/runpodctl/releases/download/v3.1.3/runpodctl-linux-arm64.tar.gz"
+      sha256 "80a964b94151e4efb0466e743ba96f4d775218aee715853de8885e7bcfa77d6d"
       define_method(:install) do
         bin.install "runpodctl"
       end
